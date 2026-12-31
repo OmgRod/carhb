@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "OmgRod's Apps",
+  "author": "OmgRod",
+  "apps": [
+    {
+      "id": "0x000000E2",
+      "name": "VolvoYouTube",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "YouTube client for Volvo Sensus (IHU 3.2) with search, home recommendations, playback, subtitles, and offline downloads.",
+      "author": "OmgRod",
+      "url": "packages/0x000000E2-0.1.0.vbf",
+      "size": 361733,
+      "sha256": "116e6c7658f031caa349f611765b527fe8496b2e797ce39bb7078412fe45a813",
+      "page": "pages/0x000000E2/README.md",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
