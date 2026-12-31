@@ -11,8 +11,8 @@
       "summary": "YouTube client for Volvo Sensus (IHU 3.2) with search, home recommendations, playback, subtitles, and offline downloads.",
       "author": "OmgRod",
       "url": "packages/0x000000E2-0.1.0.vbf",
-      "size": 361733,
-      "sha256": "116e6c7658f031caa349f611765b527fe8496b2e797ce39bb7078412fe45a813",
+      "size": 369082,
+      "sha256": "d6d2c40cbc121892ed6dcfd34556c2faaf6adc046d4c167668aabe718e540eee",
       "page": "pages/0x000000E2/README.md",
       "ihu": [
         "3.2"
