@@ -6,7 +6,7 @@
     {
       "id": "0x000000E2",
       "name": "VolvoYouTube",
-      "version": "9",
+      "version": "0.1.8",
       "versionCode": 9,
       "summary": "YouTube client for Volvo Sensus (IHU 3.2) with recommendations, search, video details, history, and playback controls.",
       "author": "OmgRod",
@@ -18,7 +18,7 @@
       ],
       "versions": [
         {
-          "version": "8",
+          "version": "0.1.7",
           "versionCode": 8,
           "url": "packages/0x000000E2-8.vbf",
           "size": 383830,
