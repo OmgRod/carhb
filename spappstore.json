@@ -6,17 +6,27 @@
     {
       "id": "0x000000E2",
       "name": "VolvoYouTube",
-      "version": "0.1.8",
-      "versionCode": 9,
+      "version": "0.1.9",
+      "versionCode": 10,
       "summary": "YouTube client for Volvo Sensus (IHU 3.2) with recommendations, search, video details, history, and playback controls.",
       "author": "OmgRod",
-      "url": "packages/0x000000E2-9.vbf",
-      "size": 384054,
-      "sha256": "478e6e2c2f92f600139cd35b95a1027c7b52c2af5a7566eaaba7480c188a969d",
+      "url": "packages/0x000000E2-0.1.9.vbf",
+      "size": 391138,
+      "sha256": "9128a6f3b933fc384bb695a4b745c94ef84d81f77d119865eb3c97dbed84b807",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.8",
+          "versionCode": 9,
+          "url": "packages/0x000000E2-9.vbf",
+          "size": 384054,
+          "sha256": "478e6e2c2f92f600139cd35b95a1027c7b52c2af5a7566eaaba7480c188a969d",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.7",
           "versionCode": 8,
